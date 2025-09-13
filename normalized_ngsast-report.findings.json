@@ -1,0 +1,3820 @@
+{
+  "findings": [
+    {
+      "description": "Class `BeanRegistrarDsl` with `28` functions detected. Defined threshold inside classes is set to `20`.\n\n## Additional information\n\n**[Class 'BeanRegistrarDsl' with '28' functions detected. Defined threshold inside classes is set to '20'](https://appthreat.com?q=detekt.TooManyFunctions)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "Class `BeanRegistrarDsl` with `28` functions detected. Defined threshold inside classes is set to `20`.\n\n## Additional information\n\n**[Class 'BeanRegistrarDsl' with '28' functions detected. Defined threshold inside classes is set to '20'](https://appthreat.com?q=detekt.TooManyFunctions)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The function handle(nullableParamRequired: String?, nullableParamNotRequired: String?, nonNullableParamRequired: String, nonNullableParamNotRequired: String, withDefaultValueBooleanParamRequired: Boolean, withDefaultValueBooleanParamNotRequired: Boolean, withDefaultValueIntParamRequired: Int, withDefaultValueIntParamNotRequired: Int, withDefaultValueStringParamRequired: String, withDefaultValueStringParamNotRequired: String, nullableMultipartParamRequired: MultipartFile?, nullableMultipartParamNotRequired: MultipartFile?, nonNullableMultipartParamRequired: MultipartFile, nonNullableMultipartParamNotRequired: MultipartFile) has too many parameters. The current threshold is set to 8.\n\n## Additional information\n\n**[The function handle(nullableParamRequired: String?, nullableParamNotRequired: String?, nonNullableParamRequired: String, nonNullableParamNotRequired: String, withDefaultValueBooleanParamRequired: Boolean, withDefaultValueBooleanParamNotRequired: Boolean, withDefaultValueIntParamRequired: Int, withDefaultValueIntParamNotRequired: Int, withDefaultValueStringParamRequired: String, withDefaultValueStringParamNotRequired: String, nullableMultipartParamRequired: MultipartFile?, nullableMultipartParamNotRequired: MultipartFile?, nonNullableMultipartParamRequired: MultipartFile, nonNullableMultipartParamNotRequired: MultipartFile) has too many parameters. The current threshold is set to 8.](https://appthreat.com?q=detekt.LongParameterList)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The function perform appears to be too complex based on Cyclomatic Complexity (complexity: 19). Defined complexity threshold for methods is set to `10`.\n\n## Additional information\n\n**[The function perform appears to be too complex based on Cyclomatic Complexity (complexity: 19). Defined complexity threshold for methods is set to '10'](https://appthreat.com?q=detekt.CyclomaticComplexMethod)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "Class `BeanRegistrarDsl` with `28` functions detected. Defined threshold inside classes is set to `20`.\n\n## Additional information\n\n**[Class 'BeanRegistrarDsl' with '28' functions detected. Defined threshold inside classes is set to '20'](https://appthreat.com?q=detekt.TooManyFunctions)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The function handle(nullableParamRequired: String?, nullableParamNotRequired: String?, nonNullableParamRequired: String, nonNullableParamNotRequired: String, withDefaultValueBooleanParamRequired: Boolean, withDefaultValueBooleanParamNotRequired: Boolean, withDefaultValueIntParamRequired: Int, withDefaultValueIntParamNotRequired: Int, withDefaultValueStringParamRequired: String, withDefaultValueStringParamNotRequired: String, nullableMultipartParamRequired: MultipartFile?, nullableMultipartParamNotRequired: MultipartFile?, nonNullableMultipartParamRequired: MultipartFile, nonNullableMultipartParamNotRequired: MultipartFile) has too many parameters. The current threshold is set to 8.\n\n## Additional information\n\n**[The function handle(nullableParamRequired: String?, nullableParamNotRequired: String?, nonNullableParamRequired: String, nonNullableParamNotRequired: String, withDefaultValueBooleanParamRequired: Boolean, withDefaultValueBooleanParamNotRequired: Boolean, withDefaultValueIntParamRequired: Int, withDefaultValueIntParamNotRequired: Int, withDefaultValueStringParamRequired: String, withDefaultValueStringParamNotRequired: String, nullableMultipartParamRequired: MultipartFile?, nullableMultipartParamNotRequired: MultipartFile?, nonNullableMultipartParamRequired: MultipartFile, nonNullableMultipartParamNotRequired: MultipartFile) has too many parameters. The current threshold is set to 8.](https://appthreat.com?q=detekt.LongParameterList)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "Class `BeanRegistrarDsl` with `28` functions detected. Defined threshold inside classes is set to `20`.\n\n## Additional information\n\n**[Class 'BeanRegistrarDsl' with '28' functions detected. Defined threshold inside classes is set to '20'](https://appthreat.com?q=detekt.TooManyFunctions)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "Class `BeanRegistrarDsl` with `28` functions detected. Defined threshold inside classes is set to `20`.\n\n## Additional information\n\n**[Class 'BeanRegistrarDsl' with '28' functions detected. Defined threshold inside classes is set to '20'](https://appthreat.com?q=detekt.TooManyFunctions)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "In most cases using a spread operator causes a full copy of the array to be created before calling a method. This may result in a performance penalty.\n\n## Additional information\n\n**[In most cases using a spread operator causes a full copy of the array to be created before calling a method. This may result in a performance penalty.](https://appthreat.com?q=detekt.SpreadOperator)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "In most cases using a spread operator causes a full copy of the array to be created before calling a method. This may result in a performance penalty.\n\n## Additional information\n\n**[In most cases using a spread operator causes a full copy of the array to be created before calling a method. This may result in a performance penalty.](https://appthreat.com?q=detekt.SpreadOperator)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "A web application accepts a user-controlled input that specifies a link to an external site, and uses that link in a Redirect. This simplifies phishing attacks.\n\n## Additional information\n\n**[Open Redirect](https://cwe.mitre.org/data/definitions/601.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "a6-misconfiguration",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The software constructs all or part of an OS command using externally-influenced input from an upstream component, but it does not neutralize or incorrectly neutralizes special elements that could modify the intended OS command when it is sent to a downstream component.\n\n## Additional information\n\n**[Remote Code Execution](https://cwe.mitre.org/data/definitions/78.html)**",
+      "severity": "CRITICAL",
+      "owasp_category": "a1-injection",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The software uses external input to construct a pathname that is intended to identify a file or directory that is located underneath a restricted parent directory, but the software does not properly neutralize special elements within the pathname that can cause the pathname to resolve to a location that is outside of the restricted directory.\n\n## Additional information\n\n**[Directory Traversal](https://cwe.mitre.org/data/definitions/22.html)**",
+      "severity": "CRITICAL",
+      "owasp_category": "a5-broken-access-control",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The software uses external input to construct a pathname that is intended to identify a file or directory that is located underneath a restricted parent directory, but the software does not properly neutralize special elements within the pathname that can cause the pathname to resolve to a location that is outside of the restricted directory.\n\n## Additional information\n\n**[Directory Traversal](https://cwe.mitre.org/data/definitions/22.html)**",
+      "severity": "CRITICAL",
+      "owasp_category": "a5-broken-access-control",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "A web application accepts a user-controlled input that specifies a link to an external site, and uses that link in a Redirect. This simplifies phishing attacks.\n\n## Additional information\n\n**[Open Redirect](https://cwe.mitre.org/data/definitions/601.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "a6-misconfiguration",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "A web application accepts a user-controlled input that specifies a link to an external site, and uses that link in a Redirect. This simplifies phishing attacks.\n\n## Additional information\n\n**[Open Redirect](https://cwe.mitre.org/data/definitions/601.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "a6-misconfiguration",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The software uses external input to construct a pathname that is intended to identify a file or directory that is located underneath a restricted parent directory, but the software does not properly neutralize special elements within the pathname that can cause the pathname to resolve to a location that is outside of the restricted directory.\n\n## Additional information\n\n**[Directory Traversal](https://cwe.mitre.org/data/definitions/22.html)**",
+      "severity": "CRITICAL",
+      "owasp_category": "a5-broken-access-control",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The software uses external input to construct a pathname that is intended to identify a file or directory that is located underneath a restricted parent directory, but the software does not properly neutralize special elements within the pathname that can cause the pathname to resolve to a location that is outside of the restricted directory.\n\n## Additional information\n\n**[Directory Traversal](https://cwe.mitre.org/data/definitions/22.html)**",
+      "severity": "CRITICAL",
+      "owasp_category": "a5-broken-access-control",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The software uses external input to construct a pathname that is intended to identify a file or directory that is located underneath a restricted parent directory, but the software does not properly neutralize special elements within the pathname that can cause the pathname to resolve to a location that is outside of the restricted directory.\n\n## Additional information\n\n**[Directory Traversal](https://cwe.mitre.org/data/definitions/22.html)**",
+      "severity": "CRITICAL",
+      "owasp_category": "a5-broken-access-control",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The software uses external input to construct a pathname that is intended to identify a file or directory that is located underneath a restricted parent directory, but the software does not properly neutralize special elements within the pathname that can cause the pathname to resolve to a location that is outside of the restricted directory.\n\n## Additional information\n\n**[Directory Traversal](https://cwe.mitre.org/data/definitions/22.html)**",
+      "severity": "CRITICAL",
+      "owasp_category": "a5-broken-access-control",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The software uses external input to construct a pathname that is intended to identify a file or directory that is located underneath a restricted parent directory, but the software does not properly neutralize special elements within the pathname that can cause the pathname to resolve to a location that is outside of the restricted directory.\n\n## Additional information\n\n**[Directory Traversal](https://cwe.mitre.org/data/definitions/22.html)**",
+      "severity": "CRITICAL",
+      "owasp_category": "a5-broken-access-control",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The software receives input from an upstream component, but it does not neutralize or incorrectly neutralizes special characters such as <, >, and & that could be interpreted as web-scripting elements when they are sent to a downstream component that processes web pages.\n\n## Additional information\n\n**[Potential XSS](https://cwe.mitre.org/data/definitions/80.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "a7-xss",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\n\n## Additional information\n\n**[High Entropy](https://cwe.mitre.org/data/definitions/312.html)**",
+      "severity": "MODERATE",
+      "owasp_category": "",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    }
+  ]
+}

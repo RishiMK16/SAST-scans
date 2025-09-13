@@ -1,0 +1,13 @@
+{
+  "findings": [
+    {
+      "description": "{\"bomFormat\": \"CycloneDX\", \"specVersion\": \"1.4\", \"serialNumber\": \"urn:uuid:9d5c76c7-f78d-4d58-a6d3-6ac8d17cd5d9\", \"version\": 1, \"metadata\": {\"timestamp\": \"2025-09-13T15:43:30.111Z\", \"tools\": [{\"vendor\": \"cyclonedx\", \"name\": \"cdxgen\", \"version\": \"8.5.2\"}], \"authors\": [{\"name\": \"Prabhu Subramanian\", \"email\": \"prabhu@appthreat.com\"}]}, \"components\": [{\"publisher\": \"\", \"group\": \"actions\", \"name\": \"checkout\", \"version\": \"v4\", \"description\": \"\", \"licenses\": [], \"purl\": \"pkg:github/actions/checkout@v4\"",
+      "severity": "LOW",
+      "owasp_category": "N/A",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "findings": [
+    {
+      "description": "{\"tool\": {\"driver\": {\"name\": \"Kotlin Static Analysis\", \"rules\": [{\"id\": \"detekt.TooManyFunctions\", \"help\": {\"text\": \"Class 'BeanRegistrarDsl' with '28' functions detected. Defined threshold inside classes is set to '20'.\", \"markdown\": \"Class 'BeanRegistrarDsl' with '28' functions detected. Defined threshold inside classes is set to '20'.\"}, \"name\": \"Class 'BeanRegistrarDsl' with '28' functions detected. Defined threshold inside classes is set to '20'\", \"properties\": {\"tags\": [\"Scan\"], \"precision",
+      "severity": "LOW",
+      "owasp_category": "N/A",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "{\"tool\": {\"driver\": {\"name\": \"Python Security Analysis\", \"rules\": [{\"id\": \"taint-open-redirect\", \"help\": {\"text\": \"A web application accepts a user-controlled input that specifies a link to an external site, and uses that link in a Redirect. This simplifies phishing attacks.\\nAn http parameter may contain a URL value and could cause the web application to redirect the request to the specified URL. By modifying the URL value to a malicious site, an attacker may successfully launch a phishing scam",
+      "severity": "LOW",
+      "owasp_category": "N/A",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "{\"tool\": {\"driver\": {\"name\": \"Secrets Audit\", \"rules\": [{\"id\": \"CWE-312\", \"help\": {\"text\": \"The application stores sensitive information in cleartext within a resource that might be accessible to another control sphere.\\nBecause the information is stored in cleartext, attackers could potentially read it. Even if the information is encoded in a way that is not human-readable, certain techniques could determine which encoding is being used, then decode the information.\", \"markdown\": \"The applicati",
+      "severity": "LOW",
+      "owasp_category": "N/A",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "{\"tool\": {\"driver\": {\"name\": \"Kotlin Security Audit\", \"version\": \"1.0.0-scan\", \"fullName\": \"Kotlin Security Audit\"}}, \"conversion\": {\"tool\": {\"driver\": {\"name\": \"@ShiftLeft/sast-scan\"}}, \"invocation\": {\"arguments\": [\"java\", \"-jar\", \"/opt/spotbugs/lib/spotbugs.jar\", \"-textui\", \"-include\", \"/usr/local/src/lib/../spotbugs/include.xml\", \"-exclude\", \"/usr/local/src/lib/../spotbugs/exclude.xml\", \"-noClassOk\", \"-sourcepath\", \"/src\", \"-quiet\", \"-medium\", \"-xml:withMessages\", \"-effort:max\", \"-nested:fals",
+      "severity": "LOW",
+      "owasp_category": "N/A",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "{\"tool\": {\"driver\": {\"name\": \"Shell Script Analysis\", \"version\": \"1.0.0-scan\", \"fullName\": \"Shell Script Analysis\"}}, \"conversion\": {\"tool\": {\"driver\": {\"name\": \"@ShiftLeft/sast-scan\"}}, \"invocation\": {\"arguments\": [\"-a\", \"--shell=bash\", \"-f\", \"json\", \"-S\", \"error\", \"--color=never\", \"/src/scripts/react-compiler/build-compiler.sh\", \"/src/scripts/react-compiler/link-compiler.sh\", \"/src/scripts/ci/pack_and_store_devtools_artifacts.sh\", \"/src/scripts/ci/test_print_warnings.sh\", \"/src/scripts/ci/chec",
+      "severity": "LOW",
+      "owasp_category": "N/A",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "{\"tool\": {\"driver\": {\"name\": \"Python Source Analyzer\", \"version\": \"1.0.0-scan\", \"fullName\": \"Python Source Analyzer\"}}, \"conversion\": {\"tool\": {\"driver\": {\"name\": \"@ShiftLeft/sast-scan\"}}, \"invocation\": {\"arguments\": [\"-r\", \"-a\", \"vuln\", \"-n\", \"3\", \"-s\", \"B101,B102,B105,B307,B308,B310,B322,B404,B601,B602,B603,B604,B605,B701,B702,B703\", \"-iii\", \"-ll\", \"-o\", \"/reports/source-python-report.json\", \"-f\", \"json\", \"-x\", \".git,.svn,.mvn,.idea,.github,.hg,dist,obj,backup,docs,tests,test,test-packages,tmp",
+      "severity": "LOW",
+      "owasp_category": "N/A",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    }
+  ]
+}

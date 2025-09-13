@@ -1,0 +1,67 @@
+{
+  "findings": [
+    {
+      "description": "{\"id\": \"CVE-2023-45133\", \"package\": \"pkg:npm/%40babel/traverse@7.28.3\", \"purl\": \"pkg:npm/%40babel/traverse@7.28.3\", \"package_type\": \"@babel\", \"package_usage\": \"N/A\", \"version\": \"7.28.3\", \"fix_version\": \"7.23.2\", \"severity\": \"CRITICAL\", \"cvss_score\": \"9.3\", \"short_description\": \"# Babel vulnerable to arbitrary code execution when compiling specifically crafted malicious code\\n### Impact\\n\\nUsing Babel to compile code that was specifically crafted by an attacker can lead to arbitrary code executio",
+      "severity": "LOW",
+      "owasp_category": "N/A",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "{\"id\": \"CVE-2025-27789\", \"package\": \"pkg:npm/%40babel/helpers@7.24.5\", \"purl\": \"pkg:npm/%40babel/helpers@7.24.5\", \"package_type\": \"@babel\", \"package_usage\": \"N/A\", \"version\": \"7.24.5\", \"fix_version\": \"7.26.10\", \"severity\": \"MEDIUM\", \"cvss_score\": \"6.2\", \"short_description\": \"# Babel has inefficient RegExp complexity in generated code with .replace when transpiling named capturing groups\\n### Impact\\n\\nWhen using Babel to compile [regular expression named capturing groups](https://developer.mozil",
+      "severity": "LOW",
+      "owasp_category": "N/A",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "{\"id\": \"GHSA-cxww-7g56-2vh6\", \"package\": \"pkg:github/actions/download-artifact@v4\", \"purl\": \"pkg:github/actions/download-artifact@v4\", \"package_type\": \"github actions\", \"package_usage\": \"N/A\", \"version\": \"v4\", \"fix_version\": \"4.1.3\", \"severity\": \"HIGH\", \"cvss_score\": \"7.3\", \"short_description\": \"# @actions/download-artifact has an Arbitrary File Write via artifact extraction\\n### Impact\\n\\nVersions of `actions/download-artifact` before 4.1.3 are vulnerable to arbitrary file write when downloadin",
+      "severity": "LOW",
+      "owasp_category": "N/A",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "{\"id\": \"CVE-2025-25288\", \"package\": \"pkg:npm/%40octokit/plugin-paginate-rest@2.21.3\", \"purl\": \"pkg:npm/%40octokit/plugin-paginate-rest@2.21.3\", \"package_type\": \"@octokit\", \"package_usage\": \"N/A\", \"version\": \"2.21.3\", \"fix_version\": \"9.2.2\", \"severity\": \"MEDIUM\", \"cvss_score\": \"5.3\", \"short_description\": \"# @octokit/plugin-paginate-rest has a Regular Expression in iterator Leads to ReDoS Vulnerability Due to Catastrophic Backtracking\\n### Summary\\nFor the npm package `@octokit/plugin-paginate-res",
+      "severity": "LOW",
+      "owasp_category": "N/A",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "{\"id\": \"CVE-2025-25290\", \"package\": \"pkg:npm/%40octokit/request@5.6.3\", \"purl\": \"pkg:npm/%40octokit/request@5.6.3\", \"package_type\": \"@octokit\", \"package_usage\": \"N/A\", \"version\": \"5.6.3\", \"fix_version\": \"8.4.1\", \"severity\": \"MEDIUM\", \"cvss_score\": \"5.3\", \"short_description\": \"# @octokit/request has a Regular Expression in fetchWrapper that Leads to ReDoS Vulnerability Due to Catastrophic Backtracking\\n### Summary\\nThe regular expression `/<([^>]+)>; rel=\\\"deprecation\\\"/` used to match the `link`",
+      "severity": "LOW",
+      "owasp_category": "N/A",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "{\"id\": \"GHSA-xffm-g5w8-qvg7\", \"package\": \"pkg:npm/%40eslint/plugin-kit@0.3.5\", \"purl\": \"pkg:npm/%40eslint/plugin-kit@0.3.5\", \"package_type\": \"@eslint\", \"package_usage\": \"N/A\", \"version\": \"0.3.5\", \"fix_version\": \"0.3.4\", \"severity\": \"LOW\", \"cvss_score\": \"2.0\", \"short_description\": \"# @eslint/plugin-kit is vulnerable to Regular Expression Denial of Service attacks through ConfigCommentParser\\n### Summary\\n\\nThe `ConfigCommentParser#parseJSONLikeConfig` API is vulnerable to a Regular Expression Den",
+      "severity": "LOW",
+      "owasp_category": "N/A",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    },
+    {
+      "description": "{\"id\": \"CVE-2025-25289\", \"package\": \"pkg:npm/%40octokit/request-error@2.1.0\", \"purl\": \"pkg:npm/%40octokit/request-error@2.1.0\", \"package_type\": \"@octokit\", \"package_usage\": \"N/A\", \"version\": \"2.1.0\", \"fix_version\": \"5.1.1\", \"severity\": \"MEDIUM\", \"cvss_score\": \"5.3\", \"short_description\": \"# @octokit/request-error has a Regular Expression in index that Leads to ReDoS Vulnerability Due to Catastrophic Backtracking\\n### Summary\\nA Regular Expression Denial of Service (ReDoS) vulnerability exists in ",
+      "severity": "LOW",
+      "owasp_category": "N/A",
+      "cwe_category": "N/A",
+      "line_number": "N/A",
+      "path": "N/A",
+      "code_snippet": "N/A"
+    }
+  ]
+}
